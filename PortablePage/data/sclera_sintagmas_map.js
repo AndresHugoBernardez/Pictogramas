@@ -133,12 +133,12 @@ window.PictoWriterData.phraseData={
   },
   "abrir nevera": {
     "codigos": [
-      "F0053",
-      "F07DC"
+      "F07DC",
+      "F0053"
     ],
     "tags": [
-      "Abrir nevera_22",
-      "abrir nevera"
+      "abrir nevera",
+      "Abrir nevera_22"
     ]
   },
   "abuelo con bebé": {
@@ -209,14 +209,14 @@ window.PictoWriterData.phraseData={
   },
   "actitud negativa en el trabajo": {
     "codigos": [
+      "F081E",
       "F005F",
-      "F0060",
-      "F081E"
+      "F0060"
     ],
     "tags": [
+      "actitud negativa en el trabajo",
       "Actitud negativa en el trabajo_1",
-      "Actitud negativa en el trabajo_22",
-      "actitud negativa en el trabajo"
+      "Actitud negativa en el trabajo_22"
     ]
   },
   "actitud positiva en el trabajo": {
@@ -323,14 +323,14 @@ window.PictoWriterData.phraseData={
   },
   "ajustes de computadora": {
     "codigos": [
+      "F0072",
       "F0070",
-      "F0071",
-      "F0072"
+      "F0071"
     ],
     "tags": [
+      "Ajustes de computadora",
       "Ajustes de computadora 2",
-      "Ajustes de computadora 3",
-      "Ajustes de computadora"
+      "Ajustes de computadora 3"
     ]
   },
   "albóndigas de patata": {
@@ -519,12 +519,12 @@ window.PictoWriterData.phraseData={
   },
   "auriculares grandes": {
     "codigos": [
-      "F0092",
-      "F09F3"
+      "F09F3",
+      "F0092"
     ],
     "tags": [
-      "Auriculares grandes_1",
-      "auriculares grandes"
+      "auriculares grandes",
+      "Auriculares grandes_1"
     ]
   },
   "autobús listo": {
@@ -733,22 +733,22 @@ window.PictoWriterData.phraseData={
   },
   "betún para zapatos": {
     "codigos": [
-      "F00BB",
-      "F0B1F"
+      "F0B1F",
+      "F00BB"
     ],
     "tags": [
-      "Betún para zapatos_1",
-      "betún para zapatos"
+      "betún para zapatos",
+      "Betún para zapatos_1"
     ]
   },
   "bicicleta triciclo": {
     "codigos": [
-      "F00C3",
-      "F0B33"
+      "F0B33",
+      "F00C3"
     ],
     "tags": [
-      "Bicicleta triciclo_22",
-      "bicicleta triciclo"
+      "bicicleta triciclo",
+      "Bicicleta triciclo_22"
     ]
   },
   "bicicletas bajo techo": {
@@ -972,21 +972,21 @@ window.PictoWriterData.phraseData={
   "botón del horno 4": {
     "codigos": [
       "F00E6",
+      "F00EC",
       "F00E7",
       "F00E8",
       "F00E9",
       "F00EA",
-      "F00EB",
-      "F00EC"
+      "F00EB"
     ],
     "tags": [
       "Botón del horno 4 0",
+      "Botón del horno 4 50",
       "Botón del horno 4 100",
       "Botón del horno 4 150",
       "Botón del horno 4 175",
       "Botón del horno 4 200",
-      "Botón del horno 4 220",
-      "Botón del horno 4 50"
+      "Botón del horno 4 220"
     ]
   },
   "botón del horno antes de apagar": {
@@ -1301,12 +1301,12 @@ window.PictoWriterData.phraseData={
   },
   "carne picada de cordero": {
     "codigos": [
-      "F0119",
-      "F0D54"
+      "F0D54",
+      "F0119"
     ],
     "tags": [
-      "Carne picada de cordero_1",
-      "carne picada de cordero"
+      "carne picada de cordero",
+      "Carne picada de cordero_1"
     ]
   },
   "carrera de ciclismo en zona reservada para sillas de ruedas": {
@@ -1363,14 +1363,14 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F0122",
       "F0123",
-      "F0124",
-      "F0DC9"
+      "F0DC9",
+      "F0124"
     ],
     "tags": [
       "Cenicero de la Cruz Roja",
       "Cenicero de la Cruz Roja_1",
-      "Cenicero de la Cruz Roja_3",
-      "cenicero de la cruz roja_2"
+      "cenicero de la cruz roja_2",
+      "Cenicero de la Cruz Roja_3"
     ]
   },
   "cenicero vacío": {
@@ -1399,18 +1399,18 @@ window.PictoWriterData.phraseData={
   },
   "cepillarse los dientes con un cepillo de dientes eléctrico": {
     "codigos": [
-      "F0128",
       "F0129",
       "F012A",
       "F012C",
-      "F012D"
+      "F012D",
+      "F0128"
     ],
     "tags": [
-      "Cepillarse los dientes con un cepillo de dientes eléctrico 77",
       "Cepillarse los dientes con un cepillo de dientes eléctrico",
       "Cepillarse los dientes con un cepillo de dientes eléctrico_1",
       "Cepillarse los dientes con un cepillo de dientes eléctrico_2",
-      "Cepillarse los dientes con un cepillo de dientes eléctrico_22"
+      "Cepillarse los dientes con un cepillo de dientes eléctrico_22",
+      "Cepillarse los dientes con un cepillo de dientes eléctrico 77"
     ]
   },
   "cepillarse los dientes con un cepillo de dientes eléctrico_1": {
@@ -1465,22 +1465,22 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F0132",
       "F0133",
+      "F0DED",
+      "F0DF0",
       "F0DE2",
       "F0DE3",
-      "F0DE4",
-      "F0DED",
       "F0DEE",
-      "F0DF0"
+      "F0DE4"
     ],
     "tags": [
       "Cepillarse los dientes",
       "Cepillarse los dientes_1",
+      "cepillarse los dientes_2",
+      "cepillarse los dientes_3",
       "cepillarse los dientes 4",
       "cepillarse los dientes 5",
-      "cepillarse los dientes 79",
-      "cepillarse los dientes_2",
       "cepillarse los dientes_22",
-      "cepillarse los dientes_3"
+      "cepillarse los dientes 79"
     ]
   },
   "cepillo de limpieza dental": {
@@ -1573,12 +1573,12 @@ window.PictoWriterData.phraseData={
   },
   "clase de informática": {
     "codigos": [
-      "F014A",
-      "F014D"
+      "F014D",
+      "F014A"
     ],
     "tags": [
-      "Clase de Informática_1",
-      "Clase de informática"
+      "Clase de informática",
+      "Clase de Informática_1"
     ]
   },
   "clase de francés": {
@@ -1991,14 +1991,14 @@ window.PictoWriterData.phraseData={
   },
   "confidencialidad del cliente": {
     "codigos": [
+      "F1077",
       "F0196",
-      "F0197",
-      "F1077"
+      "F0197"
     ],
     "tags": [
+      "confidencialidad del cliente",
       "Confidencialidad del cliente_1",
-      "Confidencialidad del cliente_2",
-      "confidencialidad del cliente"
+      "Confidencialidad del cliente_2"
     ]
   },
   "conos en zigzag para sillas de ruedas": {
@@ -2252,17 +2252,17 @@ window.PictoWriterData.phraseData={
   "criatura imaginaria": {
     "codigos": [
       "F01C1",
-      "F01C2",
-      "F01C3",
       "F114F",
-      "F1150"
+      "F1150",
+      "F01C2",
+      "F01C3"
     ],
     "tags": [
       "Criatura imaginaria",
-      "Criatura imaginaria_3",
-      "Criatura imaginaria_4",
       "criatura imaginaria_1",
-      "criatura imaginaria_2"
+      "criatura imaginaria_2",
+      "Criatura imaginaria_3",
+      "Criatura imaginaria_4"
     ]
   },
   "cruz roja plateada": {
@@ -2551,12 +2551,12 @@ window.PictoWriterData.phraseData={
   },
   "dale la vuelta a la camiseta": {
     "codigos": [
-      "F01EE",
-      "F01EF"
+      "F01EF",
+      "F01EE"
     ],
     "tags": [
-      "Dale la vuelta a la camiseta _1",
-      "Dale la vuelta a la camiseta"
+      "Dale la vuelta a la camiseta",
+      "Dale la vuelta a la camiseta _1"
     ]
   },
   "dando agua a un periquito": {
@@ -3411,12 +3411,12 @@ window.PictoWriterData.phraseData={
   },
   "empujar objeto hacia los ojos": {
     "codigos": [
-      "F0280",
-      "F1455"
+      "F1455",
+      "F0280"
     ],
     "tags": [
-      "Empujar objeto hacia los ojos_1",
-      "empujar objeto hacia los ojos"
+      "empujar objeto hacia los ojos",
+      "Empujar objeto hacia los ojos_1"
     ]
   },
   "empuje el botón del grifo": {
@@ -3647,13 +3647,13 @@ window.PictoWriterData.phraseData={
   },
   "entrada personal": {
     "codigos": [
-      "F02A5",
       "F14BB",
+      "F02A5",
       "F14BC"
     ],
     "tags": [
-      "Entrada personal_1",
       "entrada personal",
+      "Entrada personal_1",
       "entrada personal_2"
     ]
   },
@@ -4436,13 +4436,13 @@ window.PictoWriterData.phraseData={
   "hablando con la boca llena": {
     "codigos": [
       "F032F",
-      "F0330",
-      "F181D"
+      "F181D",
+      "F0330"
     ],
     "tags": [
       "Hablando con la boca llena",
-      "Hablando con la boca llena_22",
-      "hablando con la boca llena_1"
+      "hablando con la boca llena_1",
+      "Hablando con la boca llena_22"
     ]
   },
   "hablar más en voz baja green": {
@@ -4503,12 +4503,12 @@ window.PictoWriterData.phraseData={
   },
   "hamburguesa de pollo": {
     "codigos": [
-      "F0339",
-      "F1886"
+      "F1886",
+      "F0339"
     ],
     "tags": [
-      "Hamburguesa de pollo_1",
-      "hamburguesa de pollo"
+      "hamburguesa de pollo",
+      "Hamburguesa de pollo_1"
     ]
   },
   "havenzate octubre": {
@@ -4569,12 +4569,12 @@ window.PictoWriterData.phraseData={
   },
   "horario diario": {
     "codigos": [
-      "F0343",
-      "F18D9"
+      "F18D9",
+      "F0343"
     ],
     "tags": [
-      "Horario diario_1",
-      "horario diario"
+      "horario diario",
+      "Horario diario_1"
     ]
   },
   "horarios de trabajo flexibles": {
@@ -5213,14 +5213,14 @@ window.PictoWriterData.phraseData={
   },
   "jugar cerca de bicicletas": {
     "codigos": [
+      "F1A27",
       "F03BC",
-      "F03BD",
-      "F1A27"
+      "F03BD"
     ],
     "tags": [
+      "jugar cerca de bicicletas",
       "Jugar cerca de bicicletas_1",
-      "Jugar cerca de bicicletas_2",
-      "jugar cerca de bicicletas"
+      "Jugar cerca de bicicletas_2"
     ]
   },
   "juguete de martillo de clavija": {
@@ -5303,12 +5303,12 @@ window.PictoWriterData.phraseData={
   },
   "la batería recargable está vacía": {
     "codigos": [
-      "F03CC",
-      "F03CD"
+      "F03CD",
+      "F03CC"
     ],
     "tags": [
-      "La batería recargable está vacía 2",
-      "La batería recargable está vacía"
+      "La batería recargable está vacía",
+      "La batería recargable está vacía 2"
     ]
   },
   "la báscula pesa menos": {
@@ -5456,15 +5456,15 @@ window.PictoWriterData.phraseData={
   "las cosas de clase vienen": {
     "codigos": [
       "F03E5",
+      "F03E8",
       "F03E6",
-      "F03E7",
-      "F03E8"
+      "F03E7"
     ],
     "tags": [
       "Las cosas de clase vienen ",
+      "Las cosas de clase vienen",
       "Las cosas de clase vienen _1",
-      "Las cosas de clase vienen _2",
-      "Las cosas de clase vienen"
+      "Las cosas de clase vienen _2"
     ]
   },
   "las hermanas se aman": {
@@ -5569,9 +5569,9 @@ window.PictoWriterData.phraseData={
   },
   "lavarse las manos": {
     "codigos": [
-      "F03F8",
       "F1B24",
       "F1B25",
+      "F03F8",
       "F1B26",
       "F1B27",
       "F1B28",
@@ -5580,9 +5580,9 @@ window.PictoWriterData.phraseData={
       "F1B2B"
     ],
     "tags": [
-      "Lavarse las manos 3",
       "lavarse las manos_1",
       "lavarse las manos_2",
+      "Lavarse las manos 3",
       "lavarse las manos_3",
       "lavarse las manos_4",
       "lavarse las manos_5",
@@ -5618,13 +5618,13 @@ window.PictoWriterData.phraseData={
   "lea cuidadosamente": {
     "codigos": [
       "F03FC",
-      "F03FD",
-      "F03FF"
+      "F03FF",
+      "F03FD"
     ],
     "tags": [
       "Lea cuidadosamente ",
-      "Lea cuidadosamente _1",
-      "Lea cuidadosamente"
+      "Lea cuidadosamente",
+      "Lea cuidadosamente _1"
     ]
   },
   "lea cuidadosamente l": {
@@ -7467,16 +7467,16 @@ window.PictoWriterData.phraseData={
   },
   "personal de mantenimiento": {
     "codigos": [
+      "F2237",
       "F0547",
       "F0548",
-      "F0549",
-      "F2237"
+      "F0549"
     ],
     "tags": [
+      "personal de mantenimiento",
       "Personal de mantenimiento_1",
       "Personal de mantenimiento_2",
-      "Personal de mantenimiento_3",
-      "personal de mantenimiento"
+      "Personal de mantenimiento_3"
     ]
   },
   "personalizar esquí": {
@@ -7665,14 +7665,14 @@ window.PictoWriterData.phraseData={
   },
   "por qué": {
     "codigos": [
+      "F235D",
       "F056E",
-      "F056F",
-      "F235D"
+      "F056F"
     ],
     "tags": [
+      "por qué",
       "Por qué_1",
-      "Por qué_2",
-      "por qué"
+      "Por qué_2"
     ]
   },
   "port manor diciembre": {
@@ -7685,12 +7685,12 @@ window.PictoWriterData.phraseData={
   },
   "port manor enero": {
     "codigos": [
-      "F0571",
-      "F0577"
+      "F0577",
+      "F0571"
     ],
     "tags": [
-      "Port Manor Enero_1",
-      "Port Manor enero"
+      "Port Manor enero",
+      "Port Manor Enero_1"
     ]
   },
   "port manor julio": {
@@ -8055,14 +8055,14 @@ window.PictoWriterData.phraseData={
   },
   "protector solar": {
     "codigos": [
-      "F05B3",
       "F23EE",
-      "F23EF"
+      "F23EF",
+      "F05B3"
     ],
     "tags": [
-      "Protector solar_22",
       "protector solar",
-      "protector solar_1"
+      "protector solar_1",
+      "Protector solar_22"
     ]
   },
   "pulsa el botón para abrir mouse": {
@@ -8401,7 +8401,8 @@ window.PictoWriterData.phraseData={
   },
   "reloj digital": {
     "codigos": [
-      "F05FE",
+      "F2564",
+      "F2531",
       "F251F",
       "F2520",
       "F2521",
@@ -8412,7 +8413,6 @@ window.PictoWriterData.phraseData={
       "F2526",
       "F2528",
       "F2529",
-      "F2531",
       "F2532",
       "F2534",
       "F2539",
@@ -8422,12 +8422,13 @@ window.PictoWriterData.phraseData={
       "F253F",
       "F2540",
       "F2542",
+      "F05FE",
       "F2547",
-      "F2549",
-      "F2564"
+      "F2549"
     ],
     "tags": [
-      "Reloj digital 2015 ",
+      "reloj digital",
+      "reloj digital 11",
       "reloj digital 0145",
       "reloj digital 0215",
       "reloj digital 0230",
@@ -8438,7 +8439,6 @@ window.PictoWriterData.phraseData={
       "reloj digital 0830",
       "reloj digital 0930",
       "reloj digital 0945",
-      "reloj digital 11",
       "reloj digital 1130",
       "reloj digital 1245",
       "reloj digital 1430",
@@ -8448,9 +8448,9 @@ window.PictoWriterData.phraseData={
       "reloj digital 1730",
       "reloj digital 1815",
       "reloj digital 1945",
+      "Reloj digital 2015 ",
       "reloj digital 2115",
-      "reloj digital 2215 ",
-      "reloj digital"
+      "reloj digital 2215 "
     ]
   },
   "reloj digital 21h 30m": {
@@ -8623,16 +8623,16 @@ window.PictoWriterData.phraseData={
   },
   "reloj vacío": {
     "codigos": [
-      "F0616",
-      "F2566",
       "F2567",
-      "F2568"
+      "F2568",
+      "F0616",
+      "F2566"
     ],
     "tags": [
-      "Reloj vacío_22",
-      "reloj vacío 77",
       "reloj vacío",
-      "reloj vacío_1"
+      "reloj vacío_1",
+      "Reloj vacío_22",
+      "reloj vacío 77"
     ]
   },
   "reproductor daisy": {
@@ -9319,14 +9319,14 @@ window.PictoWriterData.phraseData={
   },
   "sentarse en las escaleras": {
     "codigos": [
+      "F2758",
       "F0685",
-      "F0686",
-      "F2758"
+      "F0686"
     ],
     "tags": [
+      "sentarse en las escaleras",
       "Sentarse en las escaleras_1",
-      "Sentarse en las escaleras_2",
-      "sentarse en las escaleras"
+      "Sentarse en las escaleras_2"
     ]
   },
   "sentarse sobre los pilones de la zona de juegos": {
@@ -9895,12 +9895,12 @@ window.PictoWriterData.phraseData={
   },
   "tablero digital": {
     "codigos": [
-      "F06E8",
-      "F06E9"
+      "F06E9",
+      "F06E8"
     ],
     "tags": [
-      "Tablero digital 2",
-      "Tablero digital"
+      "Tablero digital",
+      "Tablero digital 2"
     ]
   },
   "tableta pc": {
@@ -9939,12 +9939,12 @@ window.PictoWriterData.phraseData={
   },
   "tapa de botella abierta": {
     "codigos": [
-      "F06F1",
-      "F28F6"
+      "F28F6",
+      "F06F1"
     ],
     "tags": [
-      "Tapa de botella abierta_22",
-      "tapa de botella abierta"
+      "tapa de botella abierta",
+      "Tapa de botella abierta_22"
     ]
   },
   "tapa redonda para fuente de horno ver": {
@@ -9997,12 +9997,12 @@ window.PictoWriterData.phraseData={
   },
   "tarjeta electoral electoral": {
     "codigos": [
-      "F06FA",
-      "F2908"
+      "F2908",
+      "F06FA"
     ],
     "tags": [
-      "Tarjeta electoral electoral_1",
-      "tarjeta electoral electoral"
+      "tarjeta electoral electoral",
+      "Tarjeta electoral electoral_1"
     ]
   },
   "tarjeta inteligente personal tarifa de transporte público": {
@@ -10015,12 +10015,12 @@ window.PictoWriterData.phraseData={
   },
   "tarta de queso": {
     "codigos": [
-      "F06FC",
-      "F290B"
+      "F290B",
+      "F06FC"
     ],
     "tags": [
-      "Tarta de queso_22",
-      "tarta de queso"
+      "tarta de queso",
+      "Tarta de queso_22"
     ]
   },
   "te amo cruz roja": {
@@ -10103,16 +10103,16 @@ window.PictoWriterData.phraseData={
   },
   "teléfono mantén la calma verde": {
     "codigos": [
+      "F2956",
       "F070E",
       "F070F",
-      "F0710",
-      "F2956"
+      "F0710"
     ],
     "tags": [
+      "teléfono mantén la calma verde",
       "Teléfono mantén la calma verde_1",
       "Teléfono mantén la calma verde_2",
-      "Teléfono mantén la calma verde_3",
-      "teléfono mantén la calma verde"
+      "Teléfono mantén la calma verde_3"
     ]
   },
   "teléfono, mantén la calma": {
@@ -10135,12 +10135,12 @@ window.PictoWriterData.phraseData={
   },
   "termómetro con temperatura fría": {
     "codigos": [
-      "F0717",
-      "F299D"
+      "F299D",
+      "F0717"
     ],
     "tags": [
-      "Termómetro con temperatura fría_1",
-      "termómetro con temperatura fría"
+      "termómetro con temperatura fría",
+      "Termómetro con temperatura fría_1"
     ]
   },
   "termómetro para el oído": {
@@ -10315,16 +10315,16 @@ window.PictoWriterData.phraseData={
   },
   "trabajador social": {
     "codigos": [
-      "F0736",
       "F2AA0",
       "F2AA1",
-      "F2AA2"
+      "F2AA2",
+      "F0736"
     ],
     "tags": [
-      "Trabajador social_3",
       "trabajador social",
       "trabajador social_1",
-      "trabajador social_2"
+      "trabajador social_2",
+      "Trabajador social_3"
     ]
   },
   "trabajando con arcilla": {
@@ -10561,22 +10561,22 @@ window.PictoWriterData.phraseData={
   },
   "vales de formación": {
     "codigos": [
-      "F075B",
-      "F2BCA"
+      "F2BCA",
+      "F075B"
     ],
     "tags": [
-      "Vales de formación_1",
-      "vales de formación"
+      "vales de formación",
+      "Vales de formación_1"
     ]
   },
   "varita mágica": {
     "codigos": [
-      "F075C",
-      "F2BD4"
+      "F2BD4",
+      "F075C"
     ],
     "tags": [
-      "Varita mágica_22",
-      "varita mágica"
+      "varita mágica",
+      "Varita mágica_22"
     ]
   },
   "vaso medidor de 2 litros": {
@@ -12845,12 +12845,12 @@ window.PictoWriterData.phraseData={
   },
   "arrodillado para orar": {
     "codigos": [
-      "F0969",
-      "F096A"
+      "F096A",
+      "F0969"
     ],
     "tags": [
-      "arrodillado para orar 2",
-      "arrodillado para orar"
+      "arrodillado para orar",
+      "arrodillado para orar 2"
     ]
   },
   "arsenal de refugio": {
@@ -12897,7 +12897,6 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F0978",
       "F0979",
-      "F097A",
       "F097B",
       "F097C",
       "F097D",
@@ -12905,12 +12904,12 @@ window.PictoWriterData.phraseData={
       "F097F",
       "F0980",
       "F0981",
-      "F0982"
+      "F0982",
+      "F097A"
     ],
     "tags": [
       "ascensor de basura",
       "ascensor de basura_1",
-      "ascensor de basura_10",
       "ascensor de basura_2",
       "ascensor de basura_3",
       "ascensor de basura_4",
@@ -12918,7 +12917,8 @@ window.PictoWriterData.phraseData={
       "ascensor de basura_6",
       "ascensor de basura_7",
       "ascensor de basura_8",
-      "ascensor de basura_9"
+      "ascensor de basura_9",
+      "ascensor de basura_10"
     ]
   },
   "ascensor de transporte de residuos": {
@@ -12955,8 +12955,6 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F098C",
       "F098D",
-      "F098E",
-      "F098F",
       "F0990",
       "F0991",
       "F0992",
@@ -12964,13 +12962,13 @@ window.PictoWriterData.phraseData={
       "F0994",
       "F0995",
       "F0996",
-      "F0997"
+      "F0997",
+      "F098E",
+      "F098F"
     ],
     "tags": [
       "ascensor para fumadores",
       "ascensor para fumadores_1",
-      "ascensor para fumadores_10",
-      "ascensor para fumadores_11",
       "ascensor para fumadores_2",
       "ascensor para fumadores_3",
       "ascensor para fumadores_4",
@@ -12978,7 +12976,9 @@ window.PictoWriterData.phraseData={
       "ascensor para fumadores_6",
       "ascensor para fumadores_7",
       "ascensor para fumadores_8",
-      "ascensor para fumadores_9"
+      "ascensor para fumadores_9",
+      "ascensor para fumadores_10",
+      "ascensor para fumadores_11"
     ]
   },
   "ascensor para niños": {
@@ -13906,13 +13906,13 @@ window.PictoWriterData.phraseData={
   "barra de pegamento": {
     "codigos": [
       "F0A84",
-      "F0A85",
-      "F0A8C"
+      "F0A8C",
+      "F0A85"
     ],
     "tags": [
       "barra de pegamento ",
-      "barra de pegamento _1",
-      "barra de pegamento"
+      "barra de pegamento",
+      "barra de pegamento _1"
     ]
   },
   "barra de pegamento abierta": {
@@ -14089,12 +14089,12 @@ window.PictoWriterData.phraseData={
   },
   "batería recargable llena": {
     "codigos": [
-      "F0AA9",
-      "F0AAA"
+      "F0AAA",
+      "F0AA9"
     ],
     "tags": [
-      "batería recargable llena 2",
-      "batería recargable llena"
+      "batería recargable llena",
+      "batería recargable llena 2"
     ]
   },
   "batido de chocolate": {
@@ -15085,12 +15085,12 @@ window.PictoWriterData.phraseData={
   },
   "bolsa de plástico": {
     "codigos": [
-      "F0B92",
-      "F0B93"
+      "F0B93",
+      "F0B92"
     ],
     "tags": [
-      "bolsa de plástico 2",
-      "bolsa de plástico"
+      "bolsa de plástico",
+      "bolsa de plástico 2"
     ]
   },
   "bolsa de sellos parada": {
@@ -15207,12 +15207,12 @@ window.PictoWriterData.phraseData={
   },
   "bomba de insulina": {
     "codigos": [
-      "F0BA8",
-      "F0BA9"
+      "F0BA9",
+      "F0BA8"
     ],
     "tags": [
-      "bomba de insulina 2",
-      "bomba de insulina"
+      "bomba de insulina",
+      "bomba de insulina 2"
     ]
   },
   "borrador de pizarra": {
@@ -16719,14 +16719,14 @@ window.PictoWriterData.phraseData={
   },
   "carga de trabajo": {
     "codigos": [
+      "F0D30",
       "F0D2E",
-      "F0D2F",
-      "F0D30"
+      "F0D2F"
     ],
     "tags": [
+      "carga de trabajo",
       "carga de trabajo 2",
-      "carga de trabajo 3",
-      "carga de trabajo"
+      "carga de trabajo 3"
     ]
   },
   "cargador de cepillo de dientes": {
@@ -17357,12 +17357,12 @@ window.PictoWriterData.phraseData={
   },
   "centro residencial y de cuidados": {
     "codigos": [
-      "F0DDC",
-      "F0DDD"
+      "F0DDD",
+      "F0DDC"
     ],
     "tags": [
-      "centro residencial y de cuidados 2",
-      "centro residencial y de cuidados"
+      "centro residencial y de cuidados",
+      "centro residencial y de cuidados 2"
     ]
   },
   "cepillado de dientes de bajo con cepillo eléctrico": {
@@ -17449,22 +17449,22 @@ window.PictoWriterData.phraseData={
   },
   "cepillo de dientes eléctrico": {
     "codigos": [
-      "F0DF3",
       "F0DF6",
       "F0DF7",
       "F0DF8",
-      "F0DF9",
       "F0DFA",
-      "F0DFB"
+      "F0DFB",
+      "F0DF3",
+      "F0DF9"
     ],
     "tags": [
-      "cepillo de dientes eléctrico 5",
       "cepillo de dientes eléctrico",
       "cepillo de dientes eléctrico_1",
       "cepillo de dientes eléctrico_2",
-      "cepillo de dientes eléctrico_22",
       "cepillo de dientes eléctrico_3",
-      "cepillo de dientes eléctrico_4"
+      "cepillo de dientes eléctrico_4",
+      "cepillo de dientes eléctrico 5",
+      "cepillo de dientes eléctrico_22"
     ]
   },
   "cepillo de dientes eléctrico otro": {
@@ -19642,21 +19642,21 @@ window.PictoWriterData.phraseData={
       "F1001",
       "F1002",
       "F1003",
-      "F1004",
       "F1005",
       "F1006",
       "F1007",
-      "F1008"
+      "F1008",
+      "F1004"
     ],
     "tags": [
       "compañero de trabajo",
       "compañero de trabajo_1",
       "compañero de trabajo_2",
-      "compañero de trabajo_22",
       "compañero de trabajo_3",
       "compañero de trabajo_4",
       "compañero de trabajo_5",
-      "compañero de trabajo_6"
+      "compañero de trabajo_6",
+      "compañero de trabajo_22"
     ]
   },
   "competición de ciclismo": {
@@ -19929,12 +19929,12 @@ window.PictoWriterData.phraseData={
   },
   "computadora 10 minutos más": {
     "codigos": [
-      "F103C",
-      "F103D"
+      "F103D",
+      "F103C"
     ],
     "tags": [
-      "computadora 10 minutos más 2",
-      "computadora 10 minutos más"
+      "computadora 10 minutos más",
+      "computadora 10 minutos más 2"
     ]
   },
   "computadora de citas": {
@@ -20619,22 +20619,22 @@ window.PictoWriterData.phraseData={
   },
   "copa de vino": {
     "codigos": [
-      "F10D4",
-      "F10D7"
+      "F10D7",
+      "F10D4"
     ],
     "tags": [
-      "copa de vino 2",
-      "copa de vino"
+      "copa de vino",
+      "copa de vino 2"
     ]
   },
   "copa de vino blanco": {
     "codigos": [
-      "F10D5",
-      "F10D6"
+      "F10D6",
+      "F10D5"
     ],
     "tags": [
-      "copa de vino blanco 2",
-      "copa de vino blanco"
+      "copa de vino blanco",
+      "copa de vino blanco 2"
     ]
   },
   "copas de vino": {
@@ -22039,13 +22039,13 @@ window.PictoWriterData.phraseData={
   },
   "de la mano": {
     "codigos": [
-      "F122D",
       "F122E",
+      "F122D",
       "F122F"
     ],
     "tags": [
-      "de la mano 3",
       "de la mano",
+      "de la mano 3",
       "de la mano_22"
     ]
   },
@@ -22135,14 +22135,14 @@ window.PictoWriterData.phraseData={
   },
   "de pie sobre una casa pequeña": {
     "codigos": [
+      "F123E",
       "F123C",
-      "F123D",
-      "F123E"
+      "F123D"
     ],
     "tags": [
+      "de pie sobre una casa pequeña",
       "de pie sobre una casa pequeña _1",
-      "de pie sobre una casa pequeña _2",
-      "de pie sobre una casa pequeña"
+      "de pie sobre una casa pequeña _2"
     ]
   },
   "de una urraca en la meseta": {
@@ -22213,16 +22213,16 @@ window.PictoWriterData.phraseData={
   },
   "decir no": {
     "codigos": [
-      "F1251",
       "F1252",
       "F1253",
-      "F1254"
+      "F1254",
+      "F1251"
     ],
     "tags": [
-      "decir no 5",
       "decir no",
       "decir no_1",
-      "decir no_2"
+      "decir no_2",
+      "decir no 5"
     ]
   },
   "decir que sã": {
@@ -22463,6 +22463,14 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F1283",
       "F1284",
+      "F128F",
+      "F1296",
+      "F1297",
+      "F1298",
+      "F1299",
+      "F129A",
+      "F129B",
+      "F129C",
       "F1285",
       "F1286",
       "F1287",
@@ -22473,24 +22481,24 @@ window.PictoWriterData.phraseData={
       "F128C",
       "F128D",
       "F128E",
-      "F128F",
       "F1290",
       "F1291",
       "F1292",
       "F1293",
       "F1294",
-      "F1295",
-      "F1296",
-      "F1297",
-      "F1298",
-      "F1299",
-      "F129A",
-      "F129B",
-      "F129C"
+      "F1295"
     ],
     "tags": [
       "dentista Herramientas y Técnicas",
       "dentista Herramientas y Técnicas_1",
+      "dentista Herramientas y Técnicas_2",
+      "dentista Herramientas y Técnicas_3",
+      "dentista Herramientas y Técnicas_4",
+      "dentista Herramientas y Técnicas_5",
+      "dentista Herramientas y Técnicas_6",
+      "dentista Herramientas y Técnicas_7",
+      "dentista Herramientas y Técnicas_8",
+      "dentista Herramientas y Técnicas_9",
       "dentista Herramientas y Técnicas_10",
       "dentista Herramientas y Técnicas_11",
       "dentista Herramientas y Técnicas_12",
@@ -22501,20 +22509,12 @@ window.PictoWriterData.phraseData={
       "dentista Herramientas y Técnicas_17",
       "dentista Herramientas y Técnicas_18",
       "dentista Herramientas y Técnicas_19",
-      "dentista Herramientas y Técnicas_2",
       "dentista Herramientas y Técnicas_20",
       "dentista Herramientas y Técnicas_21",
       "dentista Herramientas y Técnicas_22",
       "dentista Herramientas y Técnicas_23",
       "dentista Herramientas y Técnicas_24",
-      "dentista Herramientas y Técnicas_25",
-      "dentista Herramientas y Técnicas_3",
-      "dentista Herramientas y Técnicas_4",
-      "dentista Herramientas y Técnicas_5",
-      "dentista Herramientas y Técnicas_6",
-      "dentista Herramientas y Técnicas_7",
-      "dentista Herramientas y Técnicas_8",
-      "dentista Herramientas y Técnicas_9"
+      "dentista Herramientas y Técnicas_25"
     ]
   },
   "dentista dentista muela": {
@@ -22551,12 +22551,12 @@ window.PictoWriterData.phraseData={
   },
   "dentro de la cabaña": {
     "codigos": [
-      "F12A2",
-      "F12A3"
+      "F12A3",
+      "F12A2"
     ],
     "tags": [
-      "dentro de la cabaña _1",
-      "dentro de la cabaña"
+      "dentro de la cabaña",
+      "dentro de la cabaña _1"
     ]
   },
   "deportes del mediodía": {
@@ -22800,15 +22800,15 @@ window.PictoWriterData.phraseData={
       "F12ED",
       "F12EE",
       "F12F0",
-      "F12F1",
-      "F12F2"
+      "F12F2",
+      "F12F1"
     ],
     "tags": [
       "destruir plantas",
       "destruir plantas_1",
       "destruir plantas_2",
-      "destruir plantas_22",
-      "destruir plantas_3"
+      "destruir plantas_3",
+      "destruir plantas_22"
     ]
   },
   "destruir plantas_1": {
@@ -26347,12 +26347,12 @@ window.PictoWriterData.phraseData={
   },
   "etiqueta de limpieza en seco de hidrocarburos": {
     "codigos": [
-      "F161B",
-      "F161C"
+      "F161C",
+      "F161B"
     ],
     "tags": [
-      "etiqueta de limpieza en seco de hidrocarburos _1",
-      "etiqueta de limpieza en seco de hidrocarburos"
+      "etiqueta de limpieza en seco de hidrocarburos",
+      "etiqueta de limpieza en seco de hidrocarburos _1"
     ]
   },
   "etiqueta de limpieza en seco percloroetileno": {
@@ -26591,12 +26591,12 @@ window.PictoWriterData.phraseData={
   },
   "fabricación de jabón": {
     "codigos": [
-      "F165D",
-      "F165E"
+      "F165E",
+      "F165D"
     ],
     "tags": [
-      "fabricación de jabón 2",
-      "fabricación de jabón"
+      "fabricación de jabón",
+      "fabricación de jabón 2"
     ]
   },
   "falta de trabajo en la mesa": {
@@ -26633,12 +26633,12 @@ window.PictoWriterData.phraseData={
   },
   "familia adoptiva": {
     "codigos": [
-      "F166A",
-      "F166B"
+      "F166B",
+      "F166A"
     ],
     "tags": [
-      "familia adoptiva 2",
-      "familia adoptiva"
+      "familia adoptiva",
+      "familia adoptiva 2"
     ]
   },
   "fardo de heno": {
@@ -26823,13 +26823,13 @@ window.PictoWriterData.phraseData={
   },
   "filtros de café": {
     "codigos": [
-      "F16A3",
       "F16A4",
+      "F16A3",
       "F16A5"
     ],
     "tags": [
-      "filtros de café 5",
       "filtros de café",
+      "filtros de café 5",
       "filtros de café_22"
     ]
   },
@@ -27709,14 +27709,14 @@ window.PictoWriterData.phraseData={
   },
   "grupo autista": {
     "codigos": [
+      "F17CA",
       "F17C7",
-      "F17C8",
-      "F17CA"
+      "F17C8"
     ],
     "tags": [
+      "grupo autista",
       "grupo autista 3",
-      "grupo autista 4",
-      "grupo autista"
+      "grupo autista 4"
     ]
   },
   "grupo autista 4": {
@@ -28908,21 +28908,21 @@ window.PictoWriterData.phraseData={
   "horno de mando": {
     "codigos": [
       "F18E1",
+      "F18ED",
       "F18E3",
       "F18E5",
       "F18E7",
       "F18E9",
-      "F18EB",
-      "F18ED"
+      "F18EB"
     ],
     "tags": [
       "horno de mando 0",
+      "horno de mando 50",
       "horno de mando 100",
       "horno de mando 150",
       "horno de mando 175",
       "horno de mando 200",
-      "horno de mando 220",
-      "horno de mando 50"
+      "horno de mando 220"
     ]
   },
   "horno de mando 0": {
@@ -29441,12 +29441,12 @@ window.PictoWriterData.phraseData={
   },
   "interior exterior": {
     "codigos": [
-      "F196D",
-      "F196E"
+      "F196E",
+      "F196D"
     ],
     "tags": [
-      "interior exterior 2",
-      "interior exterior"
+      "interior exterior",
+      "interior exterior 2"
     ]
   },
   "interpretación taller": {
@@ -30083,15 +30083,15 @@ window.PictoWriterData.phraseData={
   },
   "juego de pelota": {
     "codigos": [
-      "F19E8",
       "F19EA",
       "F19EB",
+      "F19E8",
       "F19EC"
     ],
     "tags": [
-      "juego de pelota 3",
       "juego de pelota",
       "juego de pelota_1",
+      "juego de pelota 3",
       "juego de pelota_22"
     ]
   },
@@ -31971,13 +31971,13 @@ window.PictoWriterData.phraseData={
   },
   "lenguaje de signos": {
     "codigos": [
-      "F1B5E",
       "F1B5F",
+      "F1B5E",
       "F1B60"
     ],
     "tags": [
-      "lenguaje de signos 3",
       "lenguaje de signos",
+      "lenguaje de signos 3",
       "lenguaje de signos_22"
     ]
   },
@@ -32771,12 +32771,12 @@ window.PictoWriterData.phraseData={
   },
   "libro de la vida": {
     "codigos": [
-      "F1BD0",
-      "F1BD1"
+      "F1BD1",
+      "F1BD0"
     ],
     "tags": [
-      "libro de la vida 2",
-      "libro de la vida"
+      "libro de la vida",
+      "libro de la vida 2"
     ]
   },
   "libro de música": {
@@ -33160,15 +33160,15 @@ window.PictoWriterData.phraseData={
       "F1C1C",
       "F1C1D",
       "F1C1E",
-      "F1C1F",
-      "F1C20"
+      "F1C20",
+      "F1C1F"
     ],
     "tags": [
       "limpiar la mesa",
       "limpiar la mesa_1",
       "limpiar la mesa_2",
-      "limpiar la mesa_22",
-      "limpiar la mesa_3"
+      "limpiar la mesa_3",
+      "limpiar la mesa_22"
     ]
   },
   "limpiar la nevera": {
@@ -33545,8 +33545,6 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F1C6B",
       "F1C6C",
-      "F1C6D",
-      "F1C6E",
       "F1C6F",
       "F1C70",
       "F1C71",
@@ -33554,13 +33552,13 @@ window.PictoWriterData.phraseData={
       "F1C73",
       "F1C74",
       "F1C75",
-      "F1C76"
+      "F1C76",
+      "F1C6D",
+      "F1C6E"
     ],
     "tags": [
       "llevar mochila",
       "llevar mochila_1",
-      "llevar mochila_10",
-      "llevar mochila_11",
       "llevar mochila_2",
       "llevar mochila_3",
       "llevar mochila_4",
@@ -33568,7 +33566,9 @@ window.PictoWriterData.phraseData={
       "llevar mochila_6",
       "llevar mochila_7",
       "llevar mochila_8",
-      "llevar mochila_9"
+      "llevar mochila_9",
+      "llevar mochila_10",
+      "llevar mochila_11"
     ]
   },
   "llevar ropa en una caja": {
@@ -34115,15 +34115,15 @@ window.PictoWriterData.phraseData={
   },
   "manejar herramienta": {
     "codigos": [
-      "F1CE9",
       "F1CEA",
       "F1CEB",
+      "F1CE9",
       "F1CEC"
     ],
     "tags": [
-      "manejar herramienta 2",
       "manejar herramienta",
       "manejar herramienta_1",
+      "manejar herramienta 2",
       "manejar herramienta_2"
     ]
   },
@@ -35664,15 +35664,15 @@ window.PictoWriterData.phraseData={
       "F1E61",
       "F1E62",
       "F1E63",
-      "F1E64",
-      "F1E65"
+      "F1E65",
+      "F1E64"
     ],
     "tags": [
       "morderse las uñas",
       "morderse las uñas_1",
       "morderse las uñas_2",
-      "morderse las uñas_22",
-      "morderse las uñas_3"
+      "morderse las uñas_3",
+      "morderse las uñas_22"
     ]
   },
   "mostrador de información": {
@@ -37916,15 +37916,15 @@ window.PictoWriterData.phraseData={
       "F20A8",
       "F20A9",
       "F20AB",
-      "F20AC",
-      "F20AE"
+      "F20AE",
+      "F20AC"
     ],
     "tags": [
       "parada de autobús",
       "parada de autobús_1",
       "parada de autobús_2",
-      "parada de autobús_22",
-      "parada de autobús_3"
+      "parada de autobús_3",
+      "parada de autobús_22"
     ]
   },
   "parada de autobús_1": {
@@ -39143,12 +39143,12 @@ window.PictoWriterData.phraseData={
   },
   "perder el autobús": {
     "codigos": [
-      "F21EA",
-      "F21EC"
+      "F21EC",
+      "F21EA"
     ],
     "tags": [
-      "perder el autobús 2",
-      "perder el autobús"
+      "perder el autobús",
+      "perder el autobús 2"
     ]
   },
   "perder el autobús rojo": {
@@ -39277,11 +39277,6 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F220C",
       "F220D",
-      "F220E",
-      "F220F",
-      "F2210",
-      "F2211",
-      "F2212",
       "F2213",
       "F2214",
       "F2215",
@@ -39289,16 +39284,16 @@ window.PictoWriterData.phraseData={
       "F2217",
       "F2218",
       "F2219",
-      "F221A"
+      "F221A",
+      "F220E",
+      "F220F",
+      "F2210",
+      "F2211",
+      "F2212"
     ],
     "tags": [
       "perro de asistencia",
       "perro de asistencia_1",
-      "perro de asistencia_10",
-      "perro de asistencia_11",
-      "perro de asistencia_12",
-      "perro de asistencia_13",
-      "perro de asistencia_14",
       "perro de asistencia_2",
       "perro de asistencia_3",
       "perro de asistencia_4",
@@ -39306,7 +39301,12 @@ window.PictoWriterData.phraseData={
       "perro de asistencia_6",
       "perro de asistencia_7",
       "perro de asistencia_8",
-      "perro de asistencia_9"
+      "perro de asistencia_9",
+      "perro de asistencia_10",
+      "perro de asistencia_11",
+      "perro de asistencia_12",
+      "perro de asistencia_13",
+      "perro de asistencia_14"
     ]
   },
   "perro mascota": {
@@ -39537,12 +39537,12 @@ window.PictoWriterData.phraseData={
   },
   "picadora de carne eléctrica": {
     "codigos": [
-      "F2257",
-      "F2258"
+      "F2258",
+      "F2257"
     ],
     "tags": [
-      "picadora de carne eléctrica 2",
-      "picadora de carne eléctrica"
+      "picadora de carne eléctrica",
+      "picadora de carne eléctrica 2"
     ]
   },
   "picadora de carne manual": {
@@ -39709,12 +39709,12 @@ window.PictoWriterData.phraseData={
   },
   "pincel de champiñones": {
     "codigos": [
-      "F2282",
-      "F2283"
+      "F2283",
+      "F2282"
     ],
     "tags": [
-      "pincel de champiñones 2",
-      "pincel de champiñones"
+      "pincel de champiñones",
+      "pincel de champiñones 2"
     ]
   },
   "pincel de integración sensorial": {
@@ -39925,12 +39925,12 @@ window.PictoWriterData.phraseData={
   },
   "placa de cocina": {
     "codigos": [
-      "F22C4",
-      "F22C7"
+      "F22C7",
+      "F22C4"
     ],
     "tags": [
-      "placa de cocina 2",
-      "placa de cocina"
+      "placa de cocina",
+      "placa de cocina 2"
     ]
   },
   "placa de cocina eléctrica": {
@@ -40495,14 +40495,14 @@ window.PictoWriterData.phraseData={
   },
   "ponerse los zapatos": {
     "codigos": [
-      "F2344",
       "F2345",
-      "F2346"
+      "F2346",
+      "F2344"
     ],
     "tags": [
-      "ponerse los zapatos 77",
       "ponerse los zapatos",
-      "ponerse los zapatos_22"
+      "ponerse los zapatos_22",
+      "ponerse los zapatos 77"
     ]
   },
   "ponerse medias de nailon": {
@@ -40664,6 +40664,14 @@ window.PictoWriterData.phraseData={
   "portadas de libros paso": {
     "codigos": [
       "F2361",
+      "F236C",
+      "F236E",
+      "F236F",
+      "F2370",
+      "F2371",
+      "F2372",
+      "F2373",
+      "F2374",
       "F2362",
       "F2363",
       "F2364",
@@ -40674,18 +40682,18 @@ window.PictoWriterData.phraseData={
       "F2369",
       "F236A",
       "F236B",
-      "F236C",
-      "F236D",
-      "F236E",
-      "F236F",
-      "F2370",
-      "F2371",
-      "F2372",
-      "F2373",
-      "F2374"
+      "F236D"
     ],
     "tags": [
       "portadas de libros paso 1",
+      "portadas de libros paso 2",
+      "portadas de libros paso 3",
+      "portadas de libros paso 4",
+      "portadas de libros paso 5",
+      "portadas de libros paso 6",
+      "portadas de libros paso 7",
+      "portadas de libros paso 8",
+      "portadas de libros paso 9",
       "portadas de libros paso 10",
       "portadas de libros paso 11",
       "portadas de libros paso 12",
@@ -40696,15 +40704,7 @@ window.PictoWriterData.phraseData={
       "portadas de libros paso 17",
       "portadas de libros paso 18",
       "portadas de libros paso 19",
-      "portadas de libros paso 2",
-      "portadas de libros paso 20",
-      "portadas de libros paso 3",
-      "portadas de libros paso 4",
-      "portadas de libros paso 5",
-      "portadas de libros paso 6",
-      "portadas de libros paso 7",
-      "portadas de libros paso 8",
-      "portadas de libros paso 9"
+      "portadas de libros paso 20"
     ]
   },
   "portadas de libros": {
@@ -41636,13 +41636,13 @@ window.PictoWriterData.phraseData={
   "queso para untar": {
     "codigos": [
       "F245B",
-      "F245C",
-      "F245E"
+      "F245E",
+      "F245C"
     ],
     "tags": [
       "queso para untar ",
-      "queso para untar 2",
-      "queso para untar"
+      "queso para untar",
+      "queso para untar 2"
     ]
   },
   "queso para untar 2": {
@@ -41830,13 +41830,13 @@ window.PictoWriterData.phraseData={
   "quitar traje de baño": {
     "codigos": [
       "F247B",
-      "F247C",
-      "F247D"
+      "F247D",
+      "F247C"
     ],
     "tags": [
       "quitar traje de baño ",
-      "quitar traje de baño _1",
-      "quitar traje de baño"
+      "quitar traje de baño",
+      "quitar traje de baño _1"
     ]
   },
   "quitar zapatos": {
@@ -42040,15 +42040,15 @@ window.PictoWriterData.phraseData={
       "F24B3",
       "F24B4",
       "F24B6",
-      "F24B7",
-      "F24B8"
+      "F24B8",
+      "F24B7"
     ],
     "tags": [
       "rebanada de pan",
       "rebanada de pan_1",
       "rebanada de pan_2",
-      "rebanada de pan_22",
-      "rebanada de pan_3"
+      "rebanada de pan_3",
+      "rebanada de pan_22"
     ]
   },
   "rebanada de pan_1": {
@@ -42655,12 +42655,12 @@ window.PictoWriterData.phraseData={
   },
   "reloj digital 1h": {
     "codigos": [
-      "F2544",
-      "F2545"
+      "F2545",
+      "F2544"
     ],
     "tags": [
-      "reloj digital 1h 30",
-      "reloj digital 1h"
+      "reloj digital 1h",
+      "reloj digital 1h 30"
     ]
   },
   "reloj digital 1h15": {
@@ -43694,21 +43694,21 @@ window.PictoWriterData.phraseData={
   "ropa mal tendida": {
     "codigos": [
       "F2608",
+      "F260E",
       "F2609",
       "F260A",
       "F260B",
       "F260C",
-      "F260D",
-      "F260E"
+      "F260D"
     ],
     "tags": [
       "ropa mal tendida ",
+      "ropa mal tendida",
       "ropa mal tendida _1",
       "ropa mal tendida _2",
       "ropa mal tendida _3",
       "ropa mal tendida _4",
-      "ropa mal tendida _5",
-      "ropa mal tendida"
+      "ropa mal tendida _5"
     ]
   },
   "ropa que se puede ensuciar": {
@@ -44613,20 +44613,20 @@ window.PictoWriterData.phraseData={
   },
   "seguridad en el lugar de trabajo": {
     "codigos": [
+      "F26E0",
       "F26DB",
       "F26DC",
       "F26DD",
       "F26DE",
-      "F26DF",
-      "F26E0"
+      "F26DF"
     ],
     "tags": [
+      "seguridad en el lugar de trabajo",
       "seguridad en el lugar de trabajo 2",
       "seguridad en el lugar de trabajo 3",
       "seguridad en el lugar de trabajo 4",
       "seguridad en el lugar de trabajo 5",
-      "seguridad en el lugar de trabajo 6",
-      "seguridad en el lugar de trabajo"
+      "seguridad en el lugar de trabajo 6"
     ]
   },
   "semana de apertura": {
@@ -46460,13 +46460,13 @@ window.PictoWriterData.phraseData={
   "suscripción de autobús": {
     "codigos": [
       "F2882",
-      "F2883",
-      "F2884"
+      "F2884",
+      "F2883"
     ],
     "tags": [
       "suscripción de autobús",
-      "suscripción de autobús_22",
-      "suscripción de autobús_3"
+      "suscripción de autobús_3",
+      "suscripción de autobús_22"
     ]
   },
   "suscripción suscripción": {
@@ -47369,12 +47369,12 @@ window.PictoWriterData.phraseData={
   },
   "teléfono quédate en casa": {
     "codigos": [
-      "F295A",
-      "F295B"
+      "F295B",
+      "F295A"
     ],
     "tags": [
-      "teléfono quédate en casa 2",
-      "teléfono quédate en casa"
+      "teléfono quédate en casa",
+      "teléfono quédate en casa 2"
     ]
   },
   "teléfono rojo": {
@@ -47541,12 +47541,12 @@ window.PictoWriterData.phraseData={
   },
   "terapia del habla": {
     "codigos": [
-      "F2986",
-      "F2987"
+      "F2987",
+      "F2986"
     ],
     "tags": [
-      "terapia del habla 2",
-      "terapia del habla"
+      "terapia del habla",
+      "terapia del habla 2"
     ]
   },
   "terapia equina": {
@@ -48472,14 +48472,6 @@ window.PictoWriterData.phraseData={
   "tocar las partes antimas": {
     "codigos": [
       "F2A55",
-      "F2A56",
-      "F2A57",
-      "F2A58",
-      "F2A59",
-      "F2A5A",
-      "F2A5B",
-      "F2A5C",
-      "F2A5D",
       "F2A5E",
       "F2A5F",
       "F2A60",
@@ -48487,18 +48479,18 @@ window.PictoWriterData.phraseData={
       "F2A62",
       "F2A63",
       "F2A64",
-      "F2A65"
+      "F2A65",
+      "F2A56",
+      "F2A57",
+      "F2A58",
+      "F2A59",
+      "F2A5A",
+      "F2A5B",
+      "F2A5C",
+      "F2A5D"
     ],
     "tags": [
       "tocar las partes antimas_1",
-      "tocar las partes antimas_10",
-      "tocar las partes antimas_11",
-      "tocar las partes antimas_12",
-      "tocar las partes antimas_13",
-      "tocar las partes antimas_14",
-      "tocar las partes antimas_15",
-      "tocar las partes antimas_16",
-      "tocar las partes antimas_17",
       "tocar las partes antimas_2",
       "tocar las partes antimas_3",
       "tocar las partes antimas_4",
@@ -48506,7 +48498,15 @@ window.PictoWriterData.phraseData={
       "tocar las partes antimas_6",
       "tocar las partes antimas_7",
       "tocar las partes antimas_8",
-      "tocar las partes antimas_9"
+      "tocar las partes antimas_9",
+      "tocar las partes antimas_10",
+      "tocar las partes antimas_11",
+      "tocar las partes antimas_12",
+      "tocar las partes antimas_13",
+      "tocar las partes antimas_14",
+      "tocar las partes antimas_15",
+      "tocar las partes antimas_16",
+      "tocar las partes antimas_17"
     ]
   },
   "tocar las partes ãntimas": {
@@ -49087,30 +49087,30 @@ window.PictoWriterData.phraseData={
     "codigos": [
       "F2AE3",
       "F2AE4",
-      "F2AE5",
       "F2AE6",
-      "F2AE7",
       "F2AE8",
       "F2AE9",
       "F2AEA",
       "F2AEB",
       "F2AEC",
       "F2AED",
-      "F2AEE"
+      "F2AEE",
+      "F2AE5",
+      "F2AE7"
     ],
     "tags": [
       "trabajo supervisado",
       "trabajo supervisado_1",
-      "trabajo supervisado_10",
       "trabajo supervisado_2",
-      "trabajo supervisado_22",
       "trabajo supervisado_3",
       "trabajo supervisado_4",
       "trabajo supervisado_5",
       "trabajo supervisado_6",
       "trabajo supervisado_7",
       "trabajo supervisado_8",
-      "trabajo supervisado_9"
+      "trabajo supervisado_9",
+      "trabajo supervisado_10",
+      "trabajo supervisado_22"
     ]
   },
   "trabajo, toma una decisión": {
@@ -49291,24 +49291,24 @@ window.PictoWriterData.phraseData={
   },
   "transporte público": {
     "codigos": [
-      "F2B19",
       "F2B1A",
       "F2B1B",
       "F2B1D",
-      "F2B1E",
       "F2B1F",
       "F2B20",
-      "F2B21"
+      "F2B21",
+      "F2B1E",
+      "F2B19"
     ],
     "tags": [
-      "transporte público 77",
       "transporte público",
       "transporte público_1",
       "transporte público_2",
-      "transporte público_22",
       "transporte público_3",
       "transporte público_4",
-      "transporte público_5"
+      "transporte público_5",
+      "transporte público_22",
+      "transporte público 77"
     ]
   },
   "transporte público_1": {
@@ -50322,13 +50322,13 @@ window.PictoWriterData.phraseData={
   "verter jabón de baño": {
     "codigos": [
       "F2C0D",
-      "F2C0E",
-      "F2C0F"
+      "F2C0F",
+      "F2C0E"
     ],
     "tags": [
       "verter jabón de baño ",
-      "verter jabón de baño _1",
-      "verter jabón de baño"
+      "verter jabón de baño",
+      "verter jabón de baño _1"
     ]
   },
   "vertido ilegal de basura": {
@@ -50507,12 +50507,12 @@ window.PictoWriterData.phraseData={
   },
   "vino blanco": {
     "codigos": [
-      "F2C40",
-      "F2C41"
+      "F2C41",
+      "F2C40"
     ],
     "tags": [
-      "vino blanco 2",
-      "vino blanco"
+      "vino blanco",
+      "vino blanco 2"
     ]
   },
   "vino espumoso": {
@@ -50711,14 +50711,14 @@ window.PictoWriterData.phraseData={
   },
   "wok eléctrico": {
     "codigos": [
+      "F2C77",
       "F2C75",
-      "F2C76",
-      "F2C77"
+      "F2C76"
     ],
     "tags": [
+      "wok eléctrico",
       "wok eléctrico 2",
-      "wok eléctrico 3",
-      "wok eléctrico"
+      "wok eléctrico 3"
     ]
   },
   "yeso redondo": {
