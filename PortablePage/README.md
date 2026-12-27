@@ -1,6 +1,6 @@
 # Portable Page
 * **Only works in Google Chrome**
-**Run PictoWriter offline, without installation or an Internet connection.**
+* **Run PictoWriter offline, without installation or an Internet connection.**
 
 
 ### Requirements
